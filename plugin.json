@@ -1,0 +1,12 @@
+{
+  "name": "apple-weather-theme",
+  "displayName": "Apple Weather Theme",
+  "version": "2.0.0",
+  "description": "Apple Weather-inspired dynamic Dark + Light UI theme with zero-filter animated SVG wallpapers, Beijing default (no IP tracking by default), opt-in IP auto-location, and official NMC China weather sync.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "切换天气定位城市（例如：上海 / 东京 / 广州番禺区）",
+    "开启或关闭 IP 自动定位天气（默认不追踪 IP，定位北京）",
+    "预览晴天、日落、雷暴等天气效果或恢复实时天气"
+  ]
+}

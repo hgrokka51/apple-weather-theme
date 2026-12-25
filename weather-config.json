@@ -1,0 +1,19 @@
+{
+  "locationMode": "manual",
+  "trackIp": false,
+  "location": {
+    "name": "北京",
+    "displayName": "中国 · 北京市",
+    "latitude": 39.9042,
+    "longitude": 116.4074,
+    "timezone": "Asia/Shanghai",
+    "nmcStationId": "Wqsps",
+    "nmcStationName": "北京"
+  },
+  "refreshIntervalMinutes": 15,
+  "surfaces": {
+    "home": true,
+    "chat": true
+  },
+  "previewCondition": null
+}

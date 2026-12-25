@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="skyBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E6FD9"/>
+      <stop offset="55%" stop-color="#3B93EC"/>
+      <stop offset="100%" stop-color="#69B7F7"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#FFF2A6"/>
+      <stop offset="55%" stop-color="#FFD43B"/>
+      <stop offset="100%" stop-color="#FFA928"/>
+    </radialGradient>
+    <linearGradient id="cloudGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#DCEEFF"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="104" height="104" rx="24" fill="url(#skyBg)"/>
+  <circle cx="78" cy="48" r="22" fill="#FFE066" opacity="0.26"/>
+  <circle cx="78" cy="48" r="15" fill="url(#sunGlow)"/>
+  <g fill="url(#cloudGrad)">
+    <circle cx="52" cy="70" r="16"/>
+    <circle cx="71" cy="67" r="19"/>
+    <circle cx="87" cy="74" r="13"/>
+    <rect x="38" y="70" width="54" height="17" rx="8.5"/>
+  </g>
+</svg>

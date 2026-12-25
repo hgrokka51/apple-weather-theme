@@ -1,0 +1,57 @@
+{
+  "id": "apple-weather-live-dark",
+  "label": "Apple Weather Live",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0A1224",
+    "foreground": "#EEF4FC",
+    "primary": "#82BBF9",
+    "primaryForeground": "#06101F",
+    "codeForeground": "#B0DCFF",
+    "sidebar": "#091022",
+    "card": "#15223DF2",
+    "homeGlow": "#6FA9E836",
+    "border": "#9AC7FD66",
+    "cardBorder": "#C4DFFE78",
+    "link": "#82D6FC",
+    "success": "#74EDBC",
+    "warning": "#FDD863",
+    "error": "#FCA8A8",
+    "sidebarStrong": "#070D1B",
+    "cardStrong": "#131F38",
+    "borderStrong": "#9AC7FD94",
+    "cardBorderStrong": "#C4DFFEA8"
+  },
+  "syntax": {
+    "comment": "#92ABC9",
+    "punctuation": "#AFC4DB",
+    "property": "#82D6FC",
+    "deleted": "#FCA8A8",
+    "inserted": "#8BF2B0",
+    "tag": "#82D6FC",
+    "constant": "#FDE896",
+    "number": "#FDC07E",
+    "string": "#8BF2B0",
+    "attrName": "#9AC9FD",
+    "builtin": "#70EBFA",
+    "operator": "#CBE0F2",
+    "variable": "#EEF5FC",
+    "attrValue": "#ADF4FC",
+    "keyword": "#CCBDFE",
+    "function": "#74B4FD",
+    "className": "#FDD863",
+    "regex": "#F9B0D8"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/live-home-dark-a.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/live-chat-dark-a.svg",
+      "rendering": "auto",
+      "opacity": 0.44
+    }
+  }
+}

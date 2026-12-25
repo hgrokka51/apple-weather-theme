@@ -1,0 +1,253 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C0CEE6"/><stop offset="33%" stop-color="#D5DFEF"/><stop offset="67%" stop-color="#E1E8F3"/><stop offset="100%" stop-color="#EAEEF6"/>
+    </linearGradient>
+    <radialGradient id="chatVeil" cx="0.5" cy="0.48" r="0.68">
+      <stop offset="0%" stop-color="#EAEEF6" stop-opacity="0.38"/>
+      <stop offset="68%" stop-color="#EAEEF6" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#EAEEF6" stop-opacity="0.06"/>
+    </radialGradient>
+    <linearGradient id="homeSoftDepth" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EAEEF6" stop-opacity="0"/>
+      <stop offset="68%" stop-color="#EAEEF6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#EAEEF6" stop-opacity="0.84"/>
+    </linearGradient>
+    
+      <radialGradient id="milkyWayGrad" cx="0.5" cy="0.5" r="0.5">
+        <stop offset="0%" stop-color="#8EB4EB" stop-opacity="0.45"/>
+        <stop offset="45%" stop-color="#4A72B5" stop-opacity="0.22"/>
+        <stop offset="100%" stop-color="#0A1633" stop-opacity="0"/>
+      </radialGradient>
+      <radialGradient id="milkyWayCore" cx="0.5" cy="0.5" r="0.5">
+        <stop offset="0%" stop-color="#DCEAFF" stop-opacity="0.42"/>
+        <stop offset="55%" stop-color="#8CB8F2" stop-opacity="0.16"/>
+        <stop offset="100%" stop-color="#0A1633" stop-opacity="0"/>
+      </radialGradient>
+      <radialGradient id="starGlow" cx="0.5" cy="0.5" r="0.5">
+        <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+        <stop offset="40%" stop-color="#BFD9FF" stop-opacity="0.18"/>
+        <stop offset="100%" stop-color="#BFD9FF" stop-opacity="0"/>
+      </radialGradient>
+      <radialGradient id="lunarHalo" cx="0.5" cy="0.5" r="0.5">
+        <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.45"/>
+        <stop offset="22%" stop-color="#A6C8F5" stop-opacity="0.14"/>
+        <stop offset="55%" stop-color="#4B78BD" stop-opacity="0.05"/>
+        <stop offset="100%" stop-color="#8EA8D6" stop-opacity="0"/>
+      </radialGradient>
+      <radialGradient id="moonSurface" cx="0.42" cy="0.38" r="0.65">
+        <stop offset="0%" stop-color="#FFFFFF"/>
+        <stop offset="58%" stop-color="#E6EEFA"/>
+        <stop offset="100%" stop-color="#C4D4EB"/>
+      </radialGradient>
+      <linearGradient id="meteorGrad" x1="0" y1="0" x2="1" y2="0.46">
+        <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+        <stop offset="40%" stop-color="#A8CEFF" stop-opacity="0.45"/>
+        <stop offset="100%" stop-color="#A8CEFF" stop-opacity="0"/>
+      </linearGradient>
+      <clipPath id="moonDiscClip">
+        <circle cx="1560" cy="200" r="34"/>
+      </clipPath>
+      <mask id="moonPhaseMask">
+               <rect x="1522" y="162" width="76" height="76" fill="black"/>
+               <path d="M 1560 166 A 34 34 0 0 0 1560 234 A 32.1 34 0 0 0 1560 166 Z" fill="white"/>
+             </mask>
+    
+    
+    <radialGradient id="cBase" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#7C93B8" stop-opacity="0.72"/>
+      <stop offset="52%" stop-color="#7C93B8" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#7C93B8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cShadow" cx="0.5" cy="0.58" r="0.5">
+      <stop offset="0%" stop-color="#4A5E80" stop-opacity="0.74"/>
+      <stop offset="55%" stop-color="#4A5E80" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#4A5E80" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cBody" cx="0.48" cy="0.42" r="0.5">
+      <stop offset="0%" stop-color="#A4B7D6" stop-opacity="0.86"/>
+      <stop offset="50%" stop-color="#A4B7D6" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#A4B7D6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cRim" cx="0.5" cy="0.36" r="0.5">
+      <stop offset="0%" stop-color="#DAE5F5" stop-opacity="0.82"/>
+      <stop offset="48%" stop-color="#DAE5F5" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#DAE5F5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cCirrus" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#DAE5F5" stop-opacity="0.46"/>
+      <stop offset="55%" stop-color="#A4B7D6" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#A4B7D6" stop-opacity="0"/>
+    </radialGradient>
+  
+  </defs>
+  <style>
+    
+      .stars-a { animation: twinkleA 5.8s ease-in-out infinite; }
+      .stars-b { animation: twinkleB 7.9s ease-in-out infinite; }
+      .stars-c { animation: twinkleC 10.2s ease-in-out infinite; }
+      .moon-halo { animation: lunarPulse 15s ease-in-out infinite; }
+      .meteor { opacity: 0; animation: shoot 58s ease-in infinite; will-change: transform, opacity; }
+      @keyframes twinkleA { 0%, 100% { opacity: 0.96; } 50% { opacity: 0.48; } }
+      @keyframes twinkleB { 0%, 100% { opacity: 0.56; } 46% { opacity: 1; } }
+      @keyframes twinkleC { 0%, 100% { opacity: 0.88; } 60% { opacity: 0.40; } }
+      @keyframes lunarPulse { 0%, 100% { opacity: 0.84; } 50% { opacity: 1; } }
+      @keyframes shoot {
+        0%, 96% { opacity: 0; transform: translate3d(0, 0, 0); }
+        96.6% { opacity: 0.92; }
+        98.2% { opacity: 0; transform: translate3d(-320px, 148px, 0); }
+        100% { opacity: 0; transform: translate3d(-320px, 148px, 0); }
+      }
+    
+    
+      .cirrus-drift { animation: driftX 233.5s linear infinite; will-change: transform; }
+      .clouds-back { animation: driftX 153.4s linear infinite; will-change: transform; }
+      .clouds-front { animation: driftX 93.4s linear infinite; will-change: transform; }
+      @keyframes driftX { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(-1920px, 0, 0); } }
+    
+    @media (prefers-reduced-motion: reduce) {
+      .cirrus-drift, .clouds-back, .clouds-front, .stars-a, .stars-b, .stars-c,
+      .moon-halo, .meteor, .sun-breathe, .rain-far, .rain-mid, .rain-near,
+      .snow-far, .snow-mid, .snow-near, .snow-sway-a, .snow-sway-b,
+      .mist-a, .mist-b {
+        animation: none !important;
+      }
+      .lightning-a, .lightning-b {
+        animation: none !important;
+        opacity: 0 !important;
+      }
+    }
+  </style>
+  <rect width="1920" height="1080" fill="url(#skyGrad)"/>
+  
+      
+      <g class="stars-a"><circle cx="1689.2" cy="472.5" r="0.6" fill="#FFF7E0" opacity="0.5"/><circle cx="38.7" cy="293.6" r="1.2" fill="#EEF5FF" opacity="0.6"/><circle cx="601" cy="230.4" r="1.2" fill="#DCE9FC" opacity="0.5"/><circle cx="557.1" cy="331.3" r="1" fill="#FFF7E0" opacity="0.6"/><circle cx="1644.6" cy="450.4" r="0.7" fill="#FFFFFF" opacity="0.6"/><circle cx="470.9" cy="20.3" r="1.4" fill="#FFFFFF" opacity="0.4"/><circle cx="797.1" cy="102.9" r="0.8" fill="#FFFFFF" opacity="0.5"/><circle cx="1537.7" cy="83.9" r="2.1" fill="#EEF5FF" opacity="0.6"/><circle cx="353.4" cy="106.4" r="1.9" fill="#FFF7E0" opacity="0.3"/><circle cx="1509.4" cy="514.4" r="0.9" fill="#EEF5FF" opacity="0.6"/><circle cx="216.8" cy="384.2" r="2.1" fill="#EEF5FF" opacity="0.6"/><circle cx="82" cy="410.2" r="2.1" fill="#EEF5FF" opacity="0.5"/><circle cx="1655.7" cy="358.7" r="0.9" fill="#EEF5FF" opacity="0.6"/><circle cx="807.9" cy="509.8" r="1.1" fill="#EEF5FF" opacity="0.5"/><circle cx="92.1" cy="402.1" r="0.6" fill="#FFFFFF" opacity="0.6"/><circle cx="320.5" cy="66" r="1.9" fill="#FFFFFF" opacity="0.4"/></g>
+      <g class="stars-b"><circle cx="1323.2" cy="12.3" r="1.9" fill="#FFF7E0" opacity="0.6"/><circle cx="35" cy="259.6" r="0.8" fill="#FFF7E0" opacity="0.3"/><circle cx="298.6" cy="221" r="1" fill="#FFF7E0" opacity="0.6"/><circle cx="546.1" cy="8.2" r="2.2" fill="#EEF5FF" opacity="0.5"/><circle cx="1486.6" cy="125" r="0.7" fill="#DCE9FC" opacity="0.3"/><circle cx="595" cy="120.2" r="2.5" fill="#FFFFFF" opacity="0.3"/><circle cx="1159" cy="84.4" r="0.6" fill="#FFF7E0" opacity="0.5"/><circle cx="698.6" cy="8.9" r="1" fill="#EEF5FF" opacity="0.3"/><circle cx="891.7" cy="496.6" r="2.2" fill="#DCE9FC" opacity="0.3"/><circle cx="426.8" cy="93" r="0.6" fill="#EEF5FF" opacity="0.5"/><circle cx="951.4" cy="507.6" r="0.6" fill="#FFF7E0" opacity="0.5"/><circle cx="403.5" cy="105.4" r="0.6" fill="#FFFFFF" opacity="0.3"/><circle cx="1333.3" cy="254.3" r="1.7" fill="#DCE9FC" opacity="0.6"/><circle cx="134.7" cy="113" r="0.7" fill="#DCE9FC" opacity="0.3"/><circle cx="166.5" cy="103.4" r="0.6" fill="#EEF5FF" opacity="0.6"/><circle cx="1682.7" cy="138" r="2.3" fill="#EEF5FF" opacity="0.4"/></g>
+      <g class="stars-c"><circle cx="1172.1" cy="34.3" r="0.6" fill="#DCE9FC" opacity="0.6"/><circle cx="885.2" cy="413.8" r="0.6" fill="#EEF5FF" opacity="0.5"/><circle cx="1886.3" cy="25.4" r="0.6" fill="#FFF7E0" opacity="0.6"/><circle cx="1792.8" cy="229.1" r="0.6" fill="#FFF7E0" opacity="0.3"/><circle cx="1415.5" cy="246.9" r="1.3" fill="#FFFFFF" opacity="0.6"/><circle cx="1223.8" cy="210.7" r="0.8" fill="#DCE9FC" opacity="0.4"/><circle cx="742.7" cy="293.4" r="0.9" fill="#DCE9FC" opacity="0.7"/><circle cx="1737" cy="487.7" r="0.6" fill="#FFF7E0" opacity="0.7"/><circle cx="1069.3" cy="92.9" r="0.6" fill="#FFFFFF" opacity="0.5"/><circle cx="1301" cy="127.5" r="2.1" fill="#FFFFFF" opacity="0.3"/><circle cx="1582.9" cy="508.5" r="0.6" fill="#FFFFFF" opacity="0.5"/><circle cx="305.1" cy="294.7" r="0.6" fill="#FFF7E0" opacity="0.3"/><circle cx="827.7" cy="5.8" r="0.6" fill="#FFFFFF" opacity="0.7"/><circle cx="1506.6" cy="151.7" r="0.6" fill="#FFFFFF" opacity="0.6"/><circle cx="595.1" cy="377.9" r="0.6" fill="#DCE9FC" opacity="0.5"/><circle cx="79" cy="196" r="0.6" fill="#FFF7E0" opacity="0.5"/></g>
+      
+      <circle cx="1560" cy="200" r="235" fill="url(#lunarHalo)" class="moon-halo"/>
+      <circle cx="1560" cy="200" r="34" fill="#3B5480" opacity="0.28"/>
+      <g clip-path="url(#moonDiscClip)" mask="url(#moonPhaseMask)" opacity="0.72">
+         <circle cx="1560" cy="200" r="34" fill="url(#moonSurface)"/>
+         <ellipse cx="1547.8" cy="192.5" rx="11.6" ry="8.5" transform="rotate(-18 1547.8 192.5)" fill="#8C9DB5" opacity="0.16"/><ellipse cx="1562.7" cy="189.1" rx="9.5" ry="6.8" transform="rotate(12 1562.7 189.1)" fill="#8C9DB5" opacity="0.13"/><ellipse cx="1570.9" cy="198.6" rx="8.2" ry="8.8" transform="rotate(8 1570.9 198.6)" fill="#8C9DB5" opacity="0.12"/><ellipse cx="1553.9" cy="204.1" rx="10.2" ry="7.5" transform="rotate(-10 1553.9 204.1)" fill="#8C9DB5" opacity="0.14"/><ellipse cx="1564.8" cy="208.8" rx="7.5" ry="5.4" transform="rotate(22 1564.8 208.8)" fill="#8C9DB5" opacity="0.1"/><ellipse cx="1543.7" cy="206.1" rx="6.1" ry="5.1" transform="rotate(-24 1543.7 206.1)" fill="#8C9DB5" opacity="0.11"/>
+       </g>
+       <circle cx="1560" cy="200" r="35.5" fill="none" stroke="#FFFFFF" stroke-width="1.2" opacity="0.12" mask="url(#moonPhaseMask)"/>
+      
+    
+  
+      <g class="cirrus-drift"><ellipse cx="890.9" cy="326.6" rx="375.8" ry="31.3" transform="rotate(1.3 890.9 326.6)" fill="url(#cCirrus)" opacity="0.2"/><ellipse cx="2810.9" cy="326.6" rx="375.8" ry="31.3" transform="rotate(1.3 2810.9 326.6)" fill="url(#cCirrus)" opacity="0.2"/><ellipse cx="1727.5" cy="97.3" rx="256.3" ry="25.7" transform="rotate(-2.9 1727.5 97.3)" fill="url(#cCirrus)" opacity="0.2"/><ellipse cx="3647.5" cy="97.3" rx="256.3" ry="25.7" transform="rotate(-2.9 3647.5 97.3)" fill="url(#cCirrus)" opacity="0.2"/><ellipse cx="274.1" cy="170.7" rx="269.7" ry="32.5" transform="rotate(-3.3 274.1 170.7)" fill="url(#cCirrus)" opacity="0.2"/><ellipse cx="2194.1" cy="170.7" rx="269.7" ry="32.5" transform="rotate(-3.3 2194.1 170.7)" fill="url(#cCirrus)" opacity="0.2"/></g>
+      <g class="clouds-back"><g opacity="0.2">
+    <ellipse cx="746" cy="69" rx="281.6" ry="105.8" fill="url(#cBase)"/>
+    <ellipse cx="630.8" cy="77.1" rx="169" ry="81.4" fill="url(#cBase)"/>
+    <ellipse cx="868.7" cy="74.4" rx="177.7" ry="75.9" fill="url(#cBase)"/>
+    <ellipse cx="723.5" cy="77.1" rx="231.6" ry="78.6" fill="url(#cShadow)"/>
+    <ellipse cx="843.6" cy="82.5" rx="147.7" ry="59.7" fill="url(#cShadow)"/>
+    <ellipse cx="673.4" cy="36.4" rx="140.2" ry="86.8" fill="url(#cBody)"/>
+    <ellipse cx="778.5" cy="22.9" rx="157.7" ry="97.6" fill="url(#cBody)"/>
+    <ellipse cx="866.2" cy="47.3" rx="120.2" ry="67.8" fill="url(#cBody)"/>
+    <ellipse cx="768.5" cy="20.2" rx="150.2" ry="59.7" fill="url(#cRim)"/>
+    <ellipse cx="675.9" cy="28.3" rx="110.1" ry="46.1" fill="url(#cRim)"/>
+  </g><g opacity="0.2">
+    <ellipse cx="2666" cy="69" rx="301.8" ry="105.8" fill="url(#cBase)"/>
+    <ellipse cx="2542.6" cy="77.1" rx="181.1" ry="81.4" fill="url(#cBase)"/>
+    <ellipse cx="2797.5" cy="74.4" rx="190.5" ry="75.9" fill="url(#cBase)"/>
+    <ellipse cx="2641.9" cy="77.1" rx="248.1" ry="78.6" fill="url(#cShadow)"/>
+    <ellipse cx="2770.6" cy="82.5" rx="158.3" ry="59.7" fill="url(#cShadow)"/>
+    <ellipse cx="2588.2" cy="36.4" rx="150.2" ry="86.8" fill="url(#cBody)"/>
+    <ellipse cx="2700.9" cy="22.9" rx="169" ry="97.6" fill="url(#cBody)"/>
+    <ellipse cx="2794.8" cy="47.3" rx="128.8" ry="67.8" fill="url(#cBody)"/>
+    <ellipse cx="2690.1" cy="20.2" rx="161" ry="59.7" fill="url(#cRim)"/>
+    <ellipse cx="2590.9" cy="28.3" rx="118" ry="46.1" fill="url(#cRim)"/>
+  </g><g opacity="0.2">
+    <ellipse cx="648" cy="296.1" rx="228.7" ry="68.9" fill="url(#cBase)"/>
+    <ellipse cx="554.5" cy="301.4" rx="137.2" ry="53" fill="url(#cBase)"/>
+    <ellipse cx="747.6" cy="299.6" rx="144.4" ry="49.5" fill="url(#cBase)"/>
+    <ellipse cx="629.7" cy="301.4" rx="188.1" ry="51.3" fill="url(#cShadow)"/>
+    <ellipse cx="727.3" cy="304.9" rx="120" ry="38.9" fill="url(#cShadow)"/>
+    <ellipse cx="589" cy="274.9" rx="113.9" ry="56.6" fill="url(#cBody)"/>
+    <ellipse cx="674.4" cy="266.1" rx="128.1" ry="63.6" fill="url(#cBody)"/>
+    <ellipse cx="745.6" cy="282" rx="97.6" ry="44.2" fill="url(#cBody)"/>
+    <ellipse cx="666.3" cy="264.3" rx="122" ry="38.9" fill="url(#cRim)"/>
+    <ellipse cx="591.1" cy="269.6" rx="89.5" ry="30" fill="url(#cRim)"/>
+  </g><g opacity="0.2">
+    <ellipse cx="2568" cy="296.1" rx="216" ry="68.9" fill="url(#cBase)"/>
+    <ellipse cx="2479.7" cy="301.4" rx="129.6" ry="53" fill="url(#cBase)"/>
+    <ellipse cx="2662.1" cy="299.6" rx="136.3" ry="49.5" fill="url(#cBase)"/>
+    <ellipse cx="2550.7" cy="301.4" rx="177.6" ry="51.3" fill="url(#cShadow)"/>
+    <ellipse cx="2642.9" cy="304.9" rx="113.3" ry="38.9" fill="url(#cShadow)"/>
+    <ellipse cx="2512.3" cy="274.9" rx="107.5" ry="56.6" fill="url(#cBody)"/>
+    <ellipse cx="2593" cy="266.1" rx="120.9" ry="63.6" fill="url(#cBody)"/>
+    <ellipse cx="2660.1" cy="282" rx="92.1" ry="44.2" fill="url(#cBody)"/>
+    <ellipse cx="2585.3" cy="264.3" rx="115.2" ry="38.9" fill="url(#cRim)"/>
+    <ellipse cx="2514.2" cy="269.6" rx="84.5" ry="30" fill="url(#cRim)"/>
+  </g></g>
+      <g class="clouds-front"><g opacity="0.2">
+    <ellipse cx="1185" cy="388.1" rx="388.8" ry="114.1" fill="url(#cBase)"/>
+    <ellipse cx="1026" cy="396.9" rx="233.3" ry="87.7" fill="url(#cBase)"/>
+    <ellipse cx="1354.3" cy="394" rx="245.4" ry="81.9" fill="url(#cBase)"/>
+    <ellipse cx="1153.9" cy="396.9" rx="319.7" ry="84.8" fill="url(#cShadow)"/>
+    <ellipse cx="1319.8" cy="402.8" rx="203.9" ry="64.3" fill="url(#cShadow)"/>
+    <ellipse cx="1084.8" cy="353" rx="193.5" ry="93.6" fill="url(#cBody)"/>
+    <ellipse cx="1229.9" cy="338.4" rx="217.7" ry="105.3" fill="url(#cBody)"/>
+    <ellipse cx="1350.9" cy="364.7" rx="165.9" ry="73.1" fill="url(#cBody)"/>
+    <ellipse cx="1216.1" cy="335.5" rx="207.4" ry="64.3" fill="url(#cRim)"/>
+    <ellipse cx="1088.2" cy="344.3" rx="152.1" ry="49.7" fill="url(#cRim)"/>
+  </g><g opacity="0.2">
+    <ellipse cx="3105" cy="388.1" rx="307.7" ry="114.1" fill="url(#cBase)"/>
+    <ellipse cx="2979.2" cy="396.9" rx="184.6" ry="87.7" fill="url(#cBase)"/>
+    <ellipse cx="3239" cy="394" rx="194.2" ry="81.9" fill="url(#cBase)"/>
+    <ellipse cx="3080.4" cy="396.9" rx="253" ry="84.8" fill="url(#cShadow)"/>
+    <ellipse cx="3211.7" cy="402.8" rx="161.4" ry="64.3" fill="url(#cShadow)"/>
+    <ellipse cx="3025.7" cy="353" rx="153.2" ry="93.6" fill="url(#cBody)"/>
+    <ellipse cx="3140.6" cy="338.4" rx="172.3" ry="105.3" fill="url(#cBody)"/>
+    <ellipse cx="3236.3" cy="364.7" rx="131.3" ry="73.1" fill="url(#cBody)"/>
+    <ellipse cx="3129.6" cy="335.5" rx="164.1" ry="64.3" fill="url(#cRim)"/>
+    <ellipse cx="3028.4" cy="344.3" rx="120.4" ry="49.7" fill="url(#cRim)"/>
+  </g><g opacity="0.3">
+    <ellipse cx="825" cy="420.3" rx="450.1" ry="139.1" fill="url(#cBase)"/>
+    <ellipse cx="641" cy="431" rx="270" ry="107" fill="url(#cBase)"/>
+    <ellipse cx="1021" cy="427.4" rx="284" ry="99.8" fill="url(#cBase)"/>
+    <ellipse cx="789" cy="431" rx="370.1" ry="103.4" fill="url(#cShadow)"/>
+    <ellipse cx="981" cy="438.1" rx="236" ry="78.4" fill="url(#cShadow)"/>
+    <ellipse cx="709" cy="377.5" rx="224" ry="114.1" fill="url(#cBody)"/>
+    <ellipse cx="877" cy="359.7" rx="252" ry="128.4" fill="url(#cBody)"/>
+    <ellipse cx="1017" cy="391.8" rx="192" ry="89.1" fill="url(#cBody)"/>
+    <ellipse cx="861" cy="356.1" rx="240" ry="78.4" fill="url(#cRim)"/>
+    <ellipse cx="713" cy="366.8" rx="176" ry="60.6" fill="url(#cRim)"/>
+  </g><g opacity="0.3">
+    <ellipse cx="2745" cy="420.3" rx="434.4" ry="139.1" fill="url(#cBase)"/>
+    <ellipse cx="2567.4" cy="431" rx="260.6" ry="107" fill="url(#cBase)"/>
+    <ellipse cx="2934.2" cy="427.4" rx="274.1" ry="99.8" fill="url(#cBase)"/>
+    <ellipse cx="2710.2" cy="431" rx="357.2" ry="103.4" fill="url(#cShadow)"/>
+    <ellipse cx="2895.6" cy="438.1" rx="227.8" ry="78.4" fill="url(#cShadow)"/>
+    <ellipse cx="2633" cy="377.5" rx="216.2" ry="114.1" fill="url(#cBody)"/>
+    <ellipse cx="2795.2" cy="359.7" rx="243.3" ry="128.4" fill="url(#cBody)"/>
+    <ellipse cx="2930.3" cy="391.8" rx="185.3" ry="89.1" fill="url(#cBody)"/>
+    <ellipse cx="2779.8" cy="356.1" rx="231.7" ry="78.4" fill="url(#cRim)"/>
+    <ellipse cx="2636.9" cy="366.8" rx="169.9" ry="60.6" fill="url(#cRim)"/>
+  </g><g opacity="0.2">
+    <ellipse cx="356" cy="286.4" rx="381.5" ry="111.8" fill="url(#cBase)"/>
+    <ellipse cx="200" cy="295" rx="228.9" ry="86" fill="url(#cBase)"/>
+    <ellipse cx="522.2" cy="292.1" rx="240.8" ry="80.2" fill="url(#cBase)"/>
+    <ellipse cx="325.5" cy="295" rx="313.7" ry="83.1" fill="url(#cShadow)"/>
+    <ellipse cx="488.3" cy="300.7" rx="200.1" ry="63" fill="url(#cShadow)"/>
+    <ellipse cx="257.7" cy="252" rx="189.9" ry="91.7" fill="url(#cBody)"/>
+    <ellipse cx="400.1" cy="237.7" rx="213.6" ry="103.2" fill="url(#cBody)"/>
+    <ellipse cx="518.8" cy="263.5" rx="162.8" ry="71.6" fill="url(#cBody)"/>
+    <ellipse cx="386.5" cy="234.8" rx="203.5" ry="63" fill="url(#cRim)"/>
+    <ellipse cx="261.1" cy="243.4" rx="149.2" ry="48.7" fill="url(#cRim)"/>
+  </g><g opacity="0.2">
+    <ellipse cx="2276" cy="286.4" rx="309.3" ry="111.8" fill="url(#cBase)"/>
+    <ellipse cx="2149.5" cy="295" rx="185.6" ry="86" fill="url(#cBase)"/>
+    <ellipse cx="2410.7" cy="292.1" rx="195.2" ry="80.2" fill="url(#cBase)"/>
+    <ellipse cx="2251.3" cy="295" rx="254.3" ry="83.1" fill="url(#cShadow)"/>
+    <ellipse cx="2383.2" cy="300.7" rx="162.2" ry="63" fill="url(#cShadow)"/>
+    <ellipse cx="2196.3" cy="252" rx="154" ry="91.7" fill="url(#cBody)"/>
+    <ellipse cx="2311.7" cy="237.7" rx="173.2" ry="103.2" fill="url(#cBody)"/>
+    <ellipse cx="2408" cy="263.5" rx="132" ry="71.6" fill="url(#cBody)"/>
+    <ellipse cx="2300.7" cy="234.8" rx="165" ry="63" fill="url(#cRim)"/>
+    <ellipse cx="2199" cy="243.4" rx="121" ry="48.7" fill="url(#cRim)"/>
+  </g></g>
+    
+  <rect width="1920" height="1080" fill="url(#chatVeil)"/>
+</svg>

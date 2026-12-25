@@ -1,0 +1,5 @@
+weather-state.json
+*.tmp.*
+assets/live-*-b.svg
+.DS_Store
+Thumbs.db
