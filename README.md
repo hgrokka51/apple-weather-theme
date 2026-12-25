@@ -21,13 +21,13 @@
 ## 安装与启用
 
 ```bash
-git clone <your-repo-url> ~/.gemini/config/plugins/apple-weather-theme
+git clone https://github.com/hgrokka51/apple-weather-theme.git ~/.gemini/config/plugins/apple-weather-theme
 ```
 
 Windows PowerShell：
 
 ```powershell
-git clone <your-repo-url> "$env:USERPROFILE\.gemini\config\plugins\apple-weather-theme"
+git clone https://github.com/hgrokka51/apple-weather-theme.git "$env:USERPROFILE\.gemini\config\plugins\apple-weather-theme"
 ```
 
 1. 打开 Antigravity 插件页启用 **Apple Weather Theme**，在 **Themes** 下点击 **Apple Weather Live** 的 **Apply**。
